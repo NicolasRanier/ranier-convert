@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ranier Convert | Conversor de Moedas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Identidade visual -->
+    <header class="brand">
+        <h1>Ranier<span>Convert.</span></h1>
+    </header>
+
+    <!-- Card principal -->
+    <main class="converter">
+
+        <div class="heading">
+            <h2>Conversor de moedas</h2>
+            <p>Converta valores de forma simples e rápida.</p>
+        </div>
+
+        <!-- Moeda de origem -->
+        <div class="field">
+
+            <label for="moeda-origem">Converter de</label>
+
+            <select id="moeda-origem">
+                <option value="brl">🇧🇷 BRL - Real brasileiro</option>
+            </select>
+
+        </div>
+
+        <div class="arrow">↓</div>
+
+        <!-- Moeda de destino -->
+        <div class="field">
+
+            <label for="moeda-destino">Converter para</label>
+
+            <select id="moeda-destino">
+                <option value="usd">🇺🇸 USD - Dólar americano</option>
+                <option value="eur">🇪🇺 EUR - Euro</option>
+            </select>
+
+        </div>
+
+        <!-- Valor digitado -->
+        <div class="field">
+
+            <label for="valor">Valor</label>
+
+            <div class="input-wrapper">
+                <span>R$</span>
+
+                <input type="number" id="valor" placeholder="0,00" min="0" step="0.01">
+            </div>
+
+        </div>
+
+        <!-- Botão de conversão -->
+        <button id="botao-converter" onclick="converterMoeda()">
+            Converter moeda
+        </button>
+
+        <p id="mensagem"></p>
+
+        <!-- Resultado da conversão -->
+        <section class="result">
+
+            <p>Valor convertido</p>
+
+            <div class="result-currency">
+                <img id="bandeira-moeda" src="./assets/us.png" alt="Bandeira da moeda">
+                <span id="nome-moeda">Dólar americano</span>
+            </div>
+
+            <h3 id="valor-convertido">US$ 0,00</h3>
+
+            <div class="rate">
+                <p id="cotacao">1 USD = 5,00 BRL</p>
+            </div>
+
+        </section>
+
+        <p class="disclaimer">
+            Cotações fixas para fins educacionais.
+        </p>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        Desenvolvido por <strong>Nicolas Ranier</strong>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
