@@ -7,6 +7,7 @@ function converterMoeda() {
     // Definição das cotações fixas
     const Dolar = 5.00
     const Euro = 6.00
+    const Libra = 7.25
 
     // Seleção dos elementos HTML
     const BandeiraMoeda = document.querySelector("#bandeira-moeda")
@@ -49,7 +50,7 @@ function converterMoeda() {
 
         }
 
-        else {
+        else if (MoedaDestino === "eur") {
             // Conversão de Real para Euro
             const ResultadoEuro = Valor / Euro
 
@@ -66,6 +67,26 @@ function converterMoeda() {
             NomeMoeda.innerHTML = "Euro"
 
             CotacaoMoeda.innerHTML = "1 EUR = 6,00 BRL"
+
+        }
+
+        else if (MoedaDestino === "gbp") {
+
+            // Conversão de Real para Libra
+            const ResultadoLibra = Valor / Libra
+
+            // Formatação monetária
+            ValorConvertido.innerHTML = ResultadoLibra.toLocaleString("pt-BR", {
+                style: "currency",
+                currency: "GBP"
+            })
+
+            // Atualização da bandeira, nome e cotação
+            BandeiraMoeda.src = "./assets/gb.png"
+
+            NomeMoeda.innerHTML = "Libra esterlina"
+
+            CotacaoMoeda.innerHTML = "1 GBP = 7,25 BRL"
 
         }
 
