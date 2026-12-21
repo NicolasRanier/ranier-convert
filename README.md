@@ -25,6 +25,7 @@ O projeto tem como objetivo aplicar conhecimentos de JavaScript e manipulação 
 
 - Conversão de Real para Dólar americano
 - Conversão de Real para Euro
+- Conversão de Real para Libra esterlina
 - Validação de campos vazios
 - Validação de valores negativos e iguais a zero
 - Formatação monetária automática
@@ -44,6 +45,7 @@ O projeto tem como objetivo aplicar conhecimentos de JavaScript e manipulação 
 - Estruturas condicionais if e else
 - Operadores lógicos e matemáticos
 - Formatação monetária com toLocaleString()
+- Estruturas condicionais if, else if e else
 - Escopo de variáveis
 - Refatoração de código
 - Documentação com comentários
@@ -62,6 +64,7 @@ As cotações utilizadas são fixas para fins educacionais:
 
 - 1 USD = R$ 5,00
 - 1 EUR = R$ 6,00
+- 1 GBP = R$ 7,25
 
 O projeto ainda não utiliza uma API de câmbio em tempo real.
 
